@@ -1,0 +1,8 @@
+{
+  "repository": "tybolt-roadmap-docs",
+  "branch": "fix-god-mode-directive-precedence-pr-b",
+  "test_name": "test_rev_5ba8x_user_action_pairing",
+  "timestamp": "20260728T003636Z",
+  "git_head": "610aa10dacd26109076d512e8461213caaa5fd2c",
+  "created_by": "evidence_bundle_generator"
+}
